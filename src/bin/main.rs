@@ -11,8 +11,6 @@ fn main() -> anyhow::Result<()> {
             let stats = parser::parse(args);
             println!("Run statistics:\n{stats:#?}");
         }
-        //
-        // Command::Update { .. } => todo!(),
     }
     Ok(())
 }
