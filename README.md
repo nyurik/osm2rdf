@@ -6,6 +6,11 @@
 [![crates.io version](https://img.shields.io/crates/l/osm2rdf.svg)](https://github.com/nyurik/osm2rdf/blob/main/LICENSE-APACHE)
 [![CI build](https://github.com/nyurik/osm2rdf/workflows/CI/badge.svg)](https://github.com/nyurik/osm2rdf/actions)
 
+> [!IMPORTANT]
+> **This repository is archived.** osm2rdf now lives in [Sophox](https://github.com/Sophox/sophox) as `crates/osm2rdf`
+> (on its `qlever` branch until Sophox moves to QLever). There it imports the planet into QLever and keeps it current
+> from minutely diffs. Open issues and pull requests there.
+
 A tool to convert OpenStreetMap database dump into RDF TTL files for injesting into an RDF database
 
 ## Development
